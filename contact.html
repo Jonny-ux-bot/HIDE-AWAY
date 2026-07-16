@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Get in touch with Food Joint — reserve a table, share feedback, or ask about catering. We'd love to hear from you.">
+    <title>Contact Us — Food Joint</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>F</text></svg>">
+</head>
+
+<body data-page="contact">
+
+    
+    <header class="header scrolled" id="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-utensils"></i></span>
+                <span class="logo-text"><span>Food</span> Joint</span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="about.html">About</a>
+                <a href="contact.html" class="active">Contact</a>
+            </nav>
+
+            <div class="nav-right">
+                <button class="cart-btn" id="cartToggle" aria-label="Open cart">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <div class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    
+    <section class="page-hero">
+        <div class="container">
+            <span class="section-label">Get in Touch</span>
+            <h1 class="section-title">Contact <span class="text-gradient">Food Joint</span></h1>
+            <p class="section-subtitle">
+                Have a question, want to reserve a table, or interested in catering? We're here for you.
+            </p>
+        </div>
+    </section>
+
+    
+    <section class="section" style="padding-top: 20px;">
+        <div class="container">
+            <div class="contact-grid">
+                
+                <div class="contact-form reveal">
+                    <h3 style="font-family: var(--font-heading); font-size: 1.4rem; margin-bottom: 24px;">Send Us a
+                        Message</h3>
+                    <form id="contact-form">
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 16px;">
+                            <div class="form-group">
+                                <label for="firstName">First Name</label>
+                                <input type="text" id="firstName" placeholder="John" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="lastName">Last Name</label>
+                                <input type="text" id="lastName" placeholder="Doe" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" placeholder="john@example.com" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" placeholder="+1 (123) 456-7890">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <select id="subject" required>
+                                <option value="" disabled selected>Select a subject</option>
+                                <option value="reservation">Table Reservation</option>
+                                <option value="catering">Catering Inquiry</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="partnership">Partnership</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" placeholder="Tell us what's on your mind..." rows="5"
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">
+                            <i class="fa-solid fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+
+                
+                <div class="contact-info-cards">
+                    <div class="contact-info-card reveal">
+                        <div class="contact-info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                        <div class="contact-info-text">
+                            <h4>Visit Us</h4>
+                            <p>123 Flavor Avenue<br>Culinary District, FD 10001</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card reveal">
+                        <div class="contact-info-icon"><i class="fa-solid fa-phone"></i></div>
+                        <div class="contact-info-text">
+                            <h4>Call Us</h4>
+                            <p>+1 (123) 456-7890<br>+1 (123) 456-7891</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card reveal">
+                        <div class="contact-info-icon"><i class="fa-solid fa-envelope"></i></div>
+                        <div class="contact-info-text">
+                            <h4>Email Us</h4>
+                            <p>hello@foodjoint.com<br>reservations@foodjoint.com</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card reveal">
+                        <div class="contact-info-icon"><i class="fa-regular fa-clock"></i></div>
+                        <div class="contact-info-text">
+                            <h4>Opening Hours</h4>
+                            <p>Monday - Friday: 11AM - 11PM<br>Saturday - Sunday: 10AM - 12AM</p>
+                        </div>
+                    </div>
+
+                    
+                    <div class="reveal" style="
+            border-radius: var(--border-radius);
+            overflow: hidden;
+            height: 220px;
+            border: 1px solid var(--clr-border-glass);
+            position: relative;
+            background: var(--clr-bg-glass);
+          ">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d387193.30596552044!2d-74.25986548248684!3d40.69714941932609!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY!5e0!3m2!1sen!2sus!4v1678886002000!5m2!1sen!2sus"
+                            width="100%" height="100%"
+                            style="border:0; filter: invert(0.9) hue-rotate(180deg) saturate(0.4);" allowfullscreen=""
+                            loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Food Joint Location">
+                        </iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="section" style="background: var(--clr-bg-secondary);">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-label reveal">FAQ</span>
+                <h2 class="section-title reveal">Frequently Asked <span class="text-gradient">Questions</span></h2>
+            </div>
+
+            <div style="max-width: 700px; margin: 48px auto 0;">
+                <div class="glass-card reveal" style="padding: 24px; margin-bottom: 16px;">
+                    <h4 style="font-family: var(--font-heading); margin-bottom: 8px;"><i class="fa-solid fa-truck-fast"
+                            style="color: var(--clr-accent-primary); margin-right: 8px;"></i>Do you offer delivery?</h4>
+                    <p style="font-size: 0.9rem; color: var(--clr-text-secondary); line-height: 1.7;">Yes! We deliver
+                        within a 10-mile radius. Orders over GH₵30$30 qualify for free delivery. Average delivery time is
+                        25-35 minutes.</p>
+                </div>
+
+                <div class="glass-card reveal" style="padding: 24px; margin-bottom: 16px;">
+                    <h4 style="font-family: var(--font-heading); margin-bottom: 8px;"><i
+                            class="fa-solid fa-calendar-check"
+                            style="color: var(--clr-accent-primary); margin-right: 8px;"></i>Can I make a reservation?
+                    </h4>
+                    <p style="font-size: 0.9rem; color: var(--clr-text-secondary); line-height: 1.7;">Absolutely! Use
+                        the contact form above, call us directly, or book through our partner platforms. We recommend
+                        reservations for parties of 4 or more.</p>
+                </div>
+
+                <div class="glass-card reveal" style="padding: 24px; margin-bottom: 16px;">
+                    <h4 style="font-family: var(--font-heading); margin-bottom: 8px;"><i class="fa-solid fa-leaf"
+                            style="color: var(--clr-accent-primary); margin-right: 8px;"></i>Do you cater to dietary
+                        restrictions?</h4>
+                    <p style="font-size: 0.9rem; color: var(--clr-text-secondary); line-height: 1.7;">Yes, we offer
+                        vegetarian, vegan, gluten-free, and halal options. Please let your server know about any
+                        allergies and we'll accommodate you.</p>
+                </div>
+
+                <div class="glass-card reveal" style="padding: 24px; margin-bottom: 16px;">
+                    <h4 style="font-family: var(--font-heading); margin-bottom: 8px;"><i
+                            class="fa-solid fa-champagne-glasses"
+                            style="color: var(--clr-accent-primary); margin-right: 8px;"></i>Do you offer catering for
+                        events?</h4>
+                    <p style="font-size: 0.9rem; color: var(--clr-text-secondary); line-height: 1.7;">We do! From
+                        intimate gatherings to corporate events, our chefs can curate a custom menu. Contact us with
+                        your event details for a personalized quote.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon"><i class="fa-solid fa-utensils"></i></span>
+                        <span class="logo-text"><span>Hide</span>Away</span>
+                    </a>
+                    <p>Bringing the world's finest cuisines to your table. Asian, European, and African flavors crafted
+                        with passion and authenticity.</p>
+                    <div class="footer-socials">
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Cuisines</h4>
+                    <ul>
+                        <li><a href="menu.html?cuisine=asian">Asian</a></li>
+                        <li><a href="menu.html?cuisine=european">European</a></li>
+                        <li><a href="menu.html?cuisine=african">African</a></li>
+                        <li><a href="menu.html">All Dishes</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="tel:+11234567890">+1 (123) 456-7890</a></li>
+                        <li><a href="mailto:hello@foodjoint.com">hello@foodjoint.com</a></li>
+                        <li><a href="#">123 Flavor Ave, Culinary District</a></li>
+                        <li><a href="#">Mon - Sun: 11AM - 11PM</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 hideaway. All rights reserved.</p>
+                <p>Crafted with <i class="fa-solid fa-heart"></i> for food lovers worldwide</p>
+            </div>
+        </div>
+    </footer>
+
+    
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-panel" id="cartPanel">
+        <div class="cart-header">
+            <h3><i class="fa-solid fa-cart-shopping"></i> Your Cart</h3>
+            <button class="cart-close" id="cartClose"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="cart-items" id="cartItems"></div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span class="cart-total-amount" id="cartTotalAmount">$0.00</span>
+            </div>
+            <button class="checkout-btn" onclick="checkout()">Proceed to Checkout <i
+                    class="fa-solid fa-arrow-right"></i></button>
+        </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>

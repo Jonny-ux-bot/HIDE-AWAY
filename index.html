@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Hide Away — A premium multi-cuisine restaurant offering the finest Asian, European, and African dishes. Order online for delivery or dine-in.">
+    <title>Hide Away — World Cuisine at Your Fingertips</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'></F>/text></svg>">
+</head>
+
+<body data-page="home">
+
+
+    <header class="header" id="header">
+        <div class="container">
+            <a href="index.html" class="logo">
+                <span class="logo-icon"><i class="fa-solid fa-utensils"></i></span>
+                <span class="logo-text"><span>Hide</span>Away</span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="index.html" class="active">Home</a>
+                <a href="menu.html">Menu</a>
+                <a href="about.html">About</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+
+            <div class="nav-right">
+                <button class="cart-btn" id="cartToggle" aria-label="Open cart">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+                <a href="menu.html" class="btn btn-primary btn-sm">Order Now</a>
+                <div class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <section class="hero" id="hero">
+        <div class="hero-bg">
+            <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1600&q=80"
+                alt="Delicious food spread">
+        </div>
+        <div class="hero-particles">
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+            <div class="particle"></div>
+        </div>
+
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fa-solid fa-wand-magic-sparkles"></i> Discover World Cuisines
+                </div>
+                <h1 class="hero-title">
+                    A World of <span class="text-gradient">Flavor</span> in Every Bite
+                </h1>
+                <p class="hero-subtitle">
+                    From the spice-infused kitchens of Africa to the delicate artistry of Asia and the rustic charm of
+                    Europe —
+                    experience extraordinary cuisine under one roof.
+                </p>
+                <div class="hero-actions">
+                    <a href="menu.html" class="btn btn-primary">Explore Menu <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="about.html" class="btn btn-outline">Our Story</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">150+</div>
+                        <div class="stat-label">Unique Dishes</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">3</div>
+                        <div class="stat-label">Continents</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">12k+</div>
+                        <div class="stat-label">Happy Customers</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="section" id="cuisines">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-label reveal">Explore</span>
+                <h2 class="section-title reveal">Our Cuisine Collection</h2>
+                <p class="section-subtitle reveal" style="margin: 0 auto;">
+                    Three continents, countless traditions, one unforgettable dining experience.
+                </p>
+            </div>
+
+            <div class="cuisines-grid">
+                <a href="menu.html?cuisine=asian" class="cuisine-card reveal">
+                    <div class="cuisine-card-img">
+                        <img src="https://images.unsplash.com/photo-1512058564366-18510be2db19?w=800&q=80"
+                            alt="Asian cuisine" loading="lazy">
+                    </div>
+                    <div class="cuisine-card-overlay"></div>
+                    <div class="cuisine-card-content">
+                        <div class="cuisine-card-icon"><i class="fa-solid fa-bowl-food"></i></div>
+                        <h3 class="cuisine-card-title">Asian Cuisine</h3>
+                        <p class="cuisine-card-desc">From delicate sushi to fiery Sichuan wok creations — experience the
+                            incredible diversity of Asian flavors.</p>
+                        <span class="cuisine-card-link">Explore dishes <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </a>
+
+                <a href="menu.html?cuisine=european" class="cuisine-card reveal">
+                    <div class="cuisine-card-img">
+                        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80"
+                            alt="European cuisine" loading="lazy">
+                    </div>
+                    <div class="cuisine-card-overlay"></div>
+                    <div class="cuisine-card-content">
+                        <div class="cuisine-card-icon"><i class="fa-solid fa-wheat-awn"></i></div>
+                        <h3 class="cuisine-card-title">European Cuisine</h3>
+                        <p class="cuisine-card-desc">Classic French bistro, rustic Italian trattoria, and hearty British
+                            comfort — Europe's finest on your plate.</p>
+                        <span class="cuisine-card-link">Explore dishes <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </a>
+
+                <a href="menu.html?cuisine=african" class="cuisine-card reveal">
+                    <div class="cuisine-card-img">
+                        <img src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?w=800&q=80"
+                            alt="African cuisine" loading="lazy">
+                    </div>
+                    <div class="cuisine-card-overlay"></div>
+                    <div class="cuisine-card-content">
+                        <div class="cuisine-card-icon"><i class="fa-solid fa-mortar-pestle"></i></div>
+                        <h3 class="cuisine-card-title">African Cuisine</h3>
+                        <p class="cuisine-card-desc">Bold spice blends, smoky flavors, and generations of culinary
+                            tradition — discover Africa's richness.</p>
+                        <span class="cuisine-card-link">Explore dishes <i class="fa-solid fa-arrow-right"></i></span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="section" style="padding-top: 0;">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-label reveal">Favorites</span>
+                <h2 class="section-title reveal">Chef's Picks & Popular Dishes</h2>
+                <p class="section-subtitle reveal" style="margin: 0 auto;">
+                    Hand-selected by our chefs and loved by thousands — these dishes define our kitchen.
+                </p>
+            </div>
+
+            <div class="dishes-grid" id="featured-dishes">
+
+            </div>
+
+            <div class="text-center" style="margin-top: 48px;">
+                <a href="menu.html" class="btn btn-outline reveal">View Full Menu <i
+                        class="fa-solid fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="section" style="background: var(--clr-bg-secondary);">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-label reveal">Why Us</span>
+                <h2 class="section-title reveal">The hideaway Difference</h2>
+                <p class="section-subtitle reveal" style="margin: 0 auto;">
+                    We're not just a restaurant — we're a passport to the world's greatest kitchens.
+                </p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-card reveal">
+                    <div class="feature-icon"><i class="fa-solid fa-earth-americas"></i></div>
+                    <h3 class="feature-title">Global Flavors</h3>
+                    <p class="feature-desc">Authentic recipes from Asia, Europe, and Africa — curated by chefs who've
+                        trained in their native regions.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon"><i class="fa-solid fa-leaf"></i></div>
+                    <h3 class="feature-title">Fresh Ingredients</h3>
+                    <p class="feature-desc">Locally sourced produce and imported specialty ingredients to ensure every
+                        dish tastes extraordinary.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon"><i class="fa-solid fa-bolt"></i></div>
+                    <h3 class="feature-title">Fast Delivery</h3>
+                    <p class="feature-desc">Hot, fresh, and at your door in 30 minutes or less. We never compromise on
+                        speed or quality.</p>
+                </div>
+                <div class="feature-card reveal">
+                    <div class="feature-icon"><i class="fa-solid fa-kitchen-set"></i></div>
+                    <h3 class="feature-title">Master Chefs</h3>
+                    <p class="feature-desc">Our chefs bring decades of experience and passion — creating dishes that
+                        tell stories of their homeland.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="section">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-label reveal">Reviews</span>
+                <h2 class="section-title reveal">What Our Guests Say</h2>
+                <p class="section-subtitle reveal" style="margin: 0 auto;">
+                    Don't take our word for it — here's what food lovers have to say.
+                </p>
+            </div>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The Jollof Rice transported me straight back to Ghana. Absolutely
+                        authentic and bursting with flavor. This place is a gem!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">AO</div>
+                        <div>
+                            <div class="testimonial-name">Jonny stone</div>
+                            <div class="testimonial-role">Food Blogger</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"Best sushi outside of Tokyo! The fish is incredibly fresh and the
+                        presentation is museum-worthy. My favorite restaurant downtown."</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">TN</div>
+                        <div>
+                            <div class="testimonial-name">Takeshi Nakamura</div>
+                            <div class="testimonial-role">Regular Customer</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="testimonial-card reveal">
+                    <div class="testimonial-stars">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The Pasta Carbonara rivals what I've had in Rome. Perfectly al dente
+                        with that silky egg sauce. We dine here every weekend!"</p>
+                    <div class="testimonial-author">
+                        <div class="testimonial-avatar">SM</div>
+                        <div>
+                            <div class="testimonial-name">Jonnystone's hideaway</div>
+                            <div class="testimonial-role">Food Critic</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="cta-section">
+        <div class="container">
+            <div class="cta-wrapper reveal">
+                <h2 class="cta-title">Ready to Take a <span class="text-gradient">Culinary Journey</span>?</h2>
+                <p class="cta-text">Order online for delivery, or reserve a table for an unforgettable dine-in
+                    experience.</p>
+                <div class="cta-actions">
+                    <a href="menu.html" class="btn btn-primary">Order Now <i class="fa-solid fa-arrow-right"></i></a>
+                    <a href="contact.html" class="btn btn-outline">Reserve a Table</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="logo">
+                        <span class="logo-icon"><i class="fa-solid fa-utensils"></i></span>
+                        <span class="logo-text"><span>Hide</span> Away</span>
+                    </a>
+                    <p>Bringing the world's finest cuisines to your table. Asian, European, and African flavors crafted
+                        with passion and authenticity.</p>
+                    <div class="footer-socials">
+                        <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="menu.html">Menu</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Cuisines</h4>
+                    <ul>
+                        <li><a href="menu.html?cuisine=asian">Asian</a></li>
+                        <li><a href="menu.html?cuisine=european">European</a></li>
+                        <li><a href="menu.html?cuisine=african">African</a></li>
+                        <li><a href="menu.html">All Dishes</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><a href="tel:+233208216303">+233 208216303</a></li>
+                        <li><a href="mailto:addabrian575@gmail.com">addabrian575@gmail.com</a></li>
+                        <li><a href="#">123 Flavor Ave, Culinary District</a></li>
+                        <li><a href="#">Mon - Sun: 11AM - 11PM</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Hide Away. All rights reserved.</p>
+                <p>Crafted with <i class="fa-solid fa-heart"></i> for food lovers worldwide</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <div class="cart-overlay" id="cartOverlay"></div>
+    <div class="cart-panel" id="cartPanel">
+        <div class="cart-header">
+            <h3><i class="fa-solid fa-cart-shopping"></i> Your Cart</h3>
+            <button class="cart-close" id="cartClose"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="cart-items" id="cartItems">
+
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span class="cart-total-amount" id="cartTotalAmount">GH₵0.00</span>
+            </div>
+            <button class="checkout-btn" onclick="checkout()">Proceed to Checkout <i
+                    class="fa-solid fa-arrow-right"></i></button>
+        </div>
+    </div>
+
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
